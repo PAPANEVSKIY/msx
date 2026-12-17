@@ -9,164 +9,154 @@
     },
     "items": [
         {
-            "title": "ТЕСТ 1: видео",
-            "playerLabel": "ТЕСТ 1: видео",
-            "action": "video:http://msx.benzac.de/media/video1.mp4"
+            "title": "ТЕСТ: Звезда",
+            "playerLabel": "Звезда",
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Ftvzvezda.bonus-tv.ru%2Fcdn%2Ftvzvezda%2Fplaylist.m3u8"
         },
         {
-            "title": "ТЕСТ 2: поток",
-            "playerLabel": "ТЕСТ 2: поток",
-            "action": "video:http://devimages.apple.com/iphone/samples/bipbop/bipbopall.m3u8"
+            "title": "ТЕСТ: Мир",
+            "playerLabel": "Мир",
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Fcdn4.skygo.mn%2Flive%2Fdisk1%2FMIR%2FHLSv3-FTA%2FMIR.m3u8"
         },
         {
             "title": "Первый Крымский",
             "playerLabel": "Первый Крымский",
-            "action": "video:http://live1.1tvcrimea.ru/1tvcrimea.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Flive1.1tvcrimea.ru%2F1tvcrimea.m3u8"
         },
         {
             "title": "Крым 24",
             "playerLabel": "Крым 24",
-            "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=https%3A%2F%2Fstreaming.televizor-24-tochka.ru%2Flive%2F28.m3u8"
         },
         {
             "title": "Миллет",
             "playerLabel": "Миллет",
-            "action": "video:http://live1.1tvcrimea.ru/milletlive.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Flive1.1tvcrimea.ru%2Fmilletlive.m3u8"
         },
         {
             "title": "Симферополь 24",
             "playerLabel": "Симферополь 24",
-            "action": "video:http://simf.1tvcrimea.ru/simferopol24.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Fsimf.1tvcrimea.ru%2Fsimferopol24.m3u8"
         },
         {
             "title": "Легендарный 24",
             "playerLabel": "Легендарный 24",
-            "action": "video:http://sevas.1tvcrimea.ru/legendarniy24.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Fsevas.1tvcrimea.ru%2Flegendarniy24.m3u8"
         },
         {
             "title": "Первый канал",
             "playerLabel": "Первый канал",
-            "action": "video:http://31.148.48.15/Pervii_kanal_HD/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.48.15%2FPervii_kanal_HD%2Findex.m3u8"
         },
         {
             "title": "Россия 1",
             "playerLabel": "Россия 1",
-            "action": "video:http://176.118.197.101/RossiyaHD/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F176.118.197.101%2FRossiyaHD%2Findex.m3u8"
         },
         {
             "title": "Россия 1 (запасной)",
             "playerLabel": "Россия 1 (запасной)",
-            "action": "video:http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Flive-gtrk.smotrim.ru%2Fvgtrk%2Fmaykop%2Frussia1-hd%2Findex.m3u8"
         },
         {
             "title": "НТВ",
             "playerLabel": "НТВ",
-            "action": "video:http://31.148.5.241/kanal_4/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_4%2Findex.m3u8"
         },
         {
             "title": "НТВ (запасной)",
             "playerLabel": "НТВ (запасной)",
-            "action": "video:http://flussonic.linkintel.ru/ntv/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2Fflussonic.linkintel.ru%2Fntv%2Findex.m3u8"
         },
         {
             "title": "Пятый канал",
             "playerLabel": "Пятый канал",
-            "action": "video:http://31.148.5.241/kanal_5/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_5%2Findex.m3u8"
         },
         {
             "title": "Россия К",
             "playerLabel": "Россия К",
-            "action": "video:http://31.148.5.241/kanal_6/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_6%2Findex.m3u8"
         },
         {
             "title": "Россия К (запасной)",
             "playerLabel": "Россия К (запасной)",
-            "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=https%3A%2F%2Flive.smotrim.ru%2Fvgtrk%2F0%2Fkultura-hd%2Findex.m3u8"
         },
         {
             "title": "Россия 24",
             "playerLabel": "Россия 24",
-            "action": "video:http://77.232.131.211/Rossiya24/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F77.232.131.211%2FRossiya24%2Findex.m3u8"
         },
         {
             "title": "Россия 24 (запасной)",
             "playerLabel": "Россия 24 (запасной)",
-            "action": "video:https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=https%3A%2F%2Fstream.smotrim.ru%2Fhls2%2Fgivc11_hd%2Fplaylist_4.m3u8"
         },
         {
             "title": "Карусель",
             "playerLabel": "Карусель",
-            "action": "video:https://stream.russian-tv.com/stream?channel=karusel"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=https%3A%2F%2Fstream.russian-tv.com%2Fstream%3Fchannel%3Dkarusel"
         },
         {
             "title": "ОТР",
             "playerLabel": "ОТР",
-            "action": "video:http://31.148.5.241/kanal_9/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_9%2Findex.m3u8"
         },
         {
             "title": "ТВ Центр",
             "playerLabel": "ТВ Центр",
-            "action": "video:http://31.148.5.241/kanal_10/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_10%2Findex.m3u8"
         },
         {
             "title": "РЕН ТВ",
             "playerLabel": "РЕН ТВ",
-            "action": "video:http://31.148.5.241/kanal_11/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_11%2Findex.m3u8"
         },
         {
             "title": "Спас",
             "playerLabel": "Спас",
-            "action": "video:http://31.148.5.241/kanal_12/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_12%2Findex.m3u8"
         },
         {
             "title": "СТС",
             "playerLabel": "СТС",
-            "action": "video:http://31.148.5.241/kanal_13/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_13%2Findex.m3u8"
         },
         {
             "title": "Домашний",
             "playerLabel": "Домашний",
-            "action": "video:http://31.148.5.241/kanal_14/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_14%2Findex.m3u8"
         },
         {
             "title": "ТВ-3",
             "playerLabel": "ТВ-3",
-            "action": "video:http://31.148.5.241/kanal_15/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_15%2Findex.m3u8"
         },
         {
             "title": "Пятница",
             "playerLabel": "Пятница",
-            "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
-        },
-        {
-            "title": "Звезда",
-            "playerLabel": "Звезда",
-            "action": "video:http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_16%2Findex.m3u8"
         },
         {
             "title": "Звезда (запасной)",
             "playerLabel": "Звезда (запасной)",
-            "action": "video:http://51.158.144.33:2021/zvezda/index.m3u8"
-        },
-        {
-            "title": "Мир",
-            "playerLabel": "Мир",
-            "action": "video:http://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F51.158.144.33%3A2021%2Fzvezda%2Findex.m3u8"
         },
         {
             "title": "ТНТ",
             "playerLabel": "ТНТ",
-            "action": "video:http://31.148.5.241/kanal_19/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_19%2Findex.m3u8"
         },
         {
             "title": "ТНТ (запасной)",
             "playerLabel": "ТНТ (запасной)",
-            "action": "video:http://45.153.24.78/TNT/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F45.153.24.78%2FTNT%2Findex.m3u8"
         },
         {
             "title": "Муз-ТВ",
             "playerLabel": "Муз-ТВ",
-            "action": "video:http://31.148.5.241/kanal_20/index.m3u8"
+            "action": "video:plugin:http://msx.benzac.de/plugins/hls.html?url=http%3A%2F%2F31.148.5.241%2Fkanal_20%2Findex.m3u8"
         }
     ]
 }
