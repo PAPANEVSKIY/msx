@@ -9,6 +9,16 @@
     },
     "items": [
         {
+            "title": "ТЕСТ 1: видео",
+            "playerLabel": "ТЕСТ 1: видео",
+            "action": "video:http://msx.benzac.de/media/video1.mp4"
+        },
+        {
+            "title": "ТЕСТ 2: поток",
+            "playerLabel": "ТЕСТ 2: поток",
+            "action": "video:http://devimages.apple.com/iphone/samples/bipbop/bipbopall.m3u8"
+        },
+        {
             "title": "Первый Крымский",
             "playerLabel": "Первый Крымский",
             "action": "video:http://live1.1tvcrimea.ru/1tvcrimea.m3u8"
