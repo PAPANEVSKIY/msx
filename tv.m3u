@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="Крым",Первый Крымский
 http://live1.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:-1 group-title="Крым",Крым 24
-https://streaming.televizor-24-tochka.ru/live/28.m3u8
 #EXTINF:-1 group-title="Крым",Миллет
 http://live1.1tvcrimea.ru/milletlive.m3u8
 #EXTINF:-1 group-title="Крым",Симферополь 24
@@ -12,25 +10,15 @@ http://sevas.1tvcrimea.ru/legendarniy24.m3u8
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Россия 1
-http://176.118.197.101/RossiyaHD/index.m3u8
-#EXTINF:-1 group-title="Федеральные",Россия 1 (запасной)
 http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
 #EXTINF:-1 group-title="Федеральные",НТВ
 http://31.148.5.241/kanal_4/index.m3u8
-#EXTINF:-1 group-title="Федеральные",НТВ (запасной)
-http://flussonic.linkintel.ru/ntv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Россия К
 http://31.148.5.241/kanal_6/index.m3u8
-#EXTINF:-1 group-title="Федеральные",Россия К (запасной)
-https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Россия 24
 http://77.232.131.211/Rossiya24/index.m3u8
-#EXTINF:-1 group-title="Федеральные",Россия 24 (запасной)
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 group-title="Федеральные",Карусель
-https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 group-title="Федеральные",ОТР
 http://31.148.5.241/kanal_9/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
@@ -49,13 +37,9 @@ http://31.148.5.241/kanal_15/index.m3u8
 http://31.148.5.241/kanal_16/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Звезда
 http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1 group-title="Федеральные",Звезда (запасной)
-http://51.158.144.33:2021/zvezda/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Мир
 http://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
 #EXTINF:-1 group-title="Федеральные",ТНТ
 http://31.148.5.241/kanal_19/index.m3u8
-#EXTINF:-1 group-title="Федеральные",ТНТ (запасной)
-http://45.153.24.78/TNT/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Муз-ТВ
 http://31.148.5.241/kanal_20/index.m3u8
