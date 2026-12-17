@@ -1,0 +1,162 @@
+{
+    "type": "pages",
+    "headline": "ТВ: Крым и федеральные",
+    "template": {
+        "type": "separate",
+        "layout": "0,0,3,2",
+        "icon": "msx-white-soft:live-tv",
+        "color": "msx-glass"
+    },
+    "items": [
+        {
+            "title": "Первый Крымский",
+            "playerLabel": "Первый Крымский",
+            "action": "video:https://live1.1tvcrimea.ru/1tvcrimea.m3u8"
+        },
+        {
+            "title": "Крым 24",
+            "playerLabel": "Крым 24",
+            "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
+        },
+        {
+            "title": "Миллет",
+            "playerLabel": "Миллет",
+            "action": "video:https://live1.1tvcrimea.ru/milletlive.m3u8"
+        },
+        {
+            "title": "Симферополь 24",
+            "playerLabel": "Симферополь 24",
+            "action": "video:https://simf.1tvcrimea.ru/simferopol24.m3u8"
+        },
+        {
+            "title": "Легендарный 24",
+            "playerLabel": "Легендарный 24",
+            "action": "video:https://sevas.1tvcrimea.ru/legendarniy24.m3u8"
+        },
+        {
+            "title": "Первый канал",
+            "playerLabel": "Первый канал",
+            "action": "video:http://31.148.48.15/Pervii_kanal_HD/index.m3u8"
+        },
+        {
+            "title": "Россия 1",
+            "playerLabel": "Россия 1",
+            "action": "video:http://176.118.197.101/RossiyaHD/index.m3u8"
+        },
+        {
+            "title": "Россия 1 (запасной)",
+            "playerLabel": "Россия 1 (запасной)",
+            "action": "video:http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8"
+        },
+        {
+            "title": "НТВ",
+            "playerLabel": "НТВ",
+            "action": "video:http://31.148.5.241/kanal_4/index.m3u8"
+        },
+        {
+            "title": "НТВ (запасной)",
+            "playerLabel": "НТВ (запасной)",
+            "action": "video:http://flussonic.linkintel.ru/ntv/index.m3u8"
+        },
+        {
+            "title": "Пятый канал",
+            "playerLabel": "Пятый канал",
+            "action": "video:http://31.148.5.241/kanal_5/index.m3u8"
+        },
+        {
+            "title": "Россия К",
+            "playerLabel": "Россия К",
+            "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
+        },
+        {
+            "title": "Россия К (запасной)",
+            "playerLabel": "Россия К (запасной)",
+            "action": "video:http://31.148.5.241/kanal_6/index.m3u8"
+        },
+        {
+            "title": "Россия 24",
+            "playerLabel": "Россия 24",
+            "action": "video:https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
+        },
+        {
+            "title": "Россия 24 (запасной)",
+            "playerLabel": "Россия 24 (запасной)",
+            "action": "video:http://77.232.131.211/Rossiya24/index.m3u8"
+        },
+        {
+            "title": "Карусель",
+            "playerLabel": "Карусель",
+            "action": "video:https://stream.russian-tv.com/stream?channel=karusel"
+        },
+        {
+            "title": "ОТР",
+            "playerLabel": "ОТР",
+            "action": "video:http://31.148.5.241/kanal_9/index.m3u8"
+        },
+        {
+            "title": "ТВ Центр",
+            "playerLabel": "ТВ Центр",
+            "action": "video:http://31.148.5.241/kanal_10/index.m3u8"
+        },
+        {
+            "title": "РЕН ТВ",
+            "playerLabel": "РЕН ТВ",
+            "action": "video:http://31.148.5.241/kanal_11/index.m3u8"
+        },
+        {
+            "title": "Спас",
+            "playerLabel": "Спас",
+            "action": "video:http://31.148.5.241/kanal_12/index.m3u8"
+        },
+        {
+            "title": "СТС",
+            "playerLabel": "СТС",
+            "action": "video:http://31.148.5.241/kanal_13/index.m3u8"
+        },
+        {
+            "title": "Домашний",
+            "playerLabel": "Домашний",
+            "action": "video:http://31.148.5.241/kanal_14/index.m3u8"
+        },
+        {
+            "title": "ТВ-3",
+            "playerLabel": "ТВ-3",
+            "action": "video:http://31.148.5.241/kanal_15/index.m3u8"
+        },
+        {
+            "title": "Пятница",
+            "playerLabel": "Пятница",
+            "action": "video:http://31.148.5.241/kanal_16/index.m3u8"
+        },
+        {
+            "title": "Звезда",
+            "playerLabel": "Звезда",
+            "action": "video:https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
+        },
+        {
+            "title": "Звезда (запасной)",
+            "playerLabel": "Звезда (запасной)",
+            "action": "video:http://51.158.144.33:2021/zvezda/index.m3u8"
+        },
+        {
+            "title": "Мир",
+            "playerLabel": "Мир",
+            "action": "video:https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8"
+        },
+        {
+            "title": "ТНТ",
+            "playerLabel": "ТНТ",
+            "action": "video:http://31.148.5.241/kanal_19/index.m3u8"
+        },
+        {
+            "title": "ТНТ (запасной)",
+            "playerLabel": "ТНТ (запасной)",
+            "action": "video:http://45.153.24.78/TNT/index.m3u8"
+        },
+        {
+            "title": "Муз-ТВ",
+            "playerLabel": "Муз-ТВ",
+            "action": "video:http://31.148.5.241/kanal_20/index.m3u8"
+        }
+    ]
+}
